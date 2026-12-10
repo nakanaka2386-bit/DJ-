@@ -1,5 +1,7 @@
 # MUSE → GitHub → Windows djay
 
+MUSEへの作業依頼と今後の相談は [連携方針](COLLABORATION.md) と [Issue #1](https://github.com/nakanaka2386-bit/DJ-/issues/1) を参照してください。
+
 MUSE はこのディレクトリの `command.json` だけを更新します。自然言語の開始指示は `start-test`、中止指示は `stop` に変換し、対象ブランチにコミットします。毎回新しい UUID と現在の UTC 時刻を使います。
 
 ```json
