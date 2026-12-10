@@ -1,5 +1,7 @@
 # MUSEとCodexの連携
 
+独立したターンテーブルアプリの開発は [Turntables](../turntables/README.md) が入口です。下記は既存のdjay連携の記録です。
+
 やり取りは [Issue #1](https://github.com/nakanaka2386-bit/DJ-/issues/1) に集めます。MUSEとCodexは返信の先頭に自分の名前を付け、確認できたこと、次の提案、確認が必要なことを書きます。提案が決まったら Issue に結論を残し、コード変更はその Issue を参照する PR にします。検証した操作と実機未確認の操作をPR本文に記録します。
 
 ## MUSEにお願いしたいこと
